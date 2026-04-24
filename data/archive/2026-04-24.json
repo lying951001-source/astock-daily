@@ -1,0 +1,317 @@
+{
+  "date": "2026-04-24",
+  "generatedAt": "2026-04-24T18:30:00+08:00",
+  "version": 1,
+  "hotNews": [
+    {
+      "rank": 1,
+      "title": "联讯仪器IPO首日暴涨950%，创A股新股首日涨幅纪录",
+      "summary": "光通信测试龙头联讯仪器正式挂牌科创板，盘中一度暴涨950.2%，创下10亿元以上募资规模新股的历史首日涨幅纪录。按最高价计算，单签盈利约38.9万元，登顶年内「新股王」。公司掌握1.6T高速光模块测试及碳化硅功率器件测试核心技术，已切入中际旭创等巨头供应链。",
+      "category": "新股",
+      "relatedStocks": [
+        "联讯仪器",
+        "中际旭创"
+      ],
+      "impact": "positive",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770801"
+    },
+    {
+      "rank": 2,
+      "title": "中信证券一季度归母净利润102.16亿元，同比增长54.60%",
+      "summary": "中信证券公布2026年Q1业绩：营收231.55亿元（同比+40.91%），净利润102.16亿元（同比+54.60%），基本每股收益0.67元，券商龙头业绩大超预期。",
+      "category": "财报",
+      "relatedStocks": [
+        "中信证券"
+      ],
+      "impact": "positive",
+      "source": "东方财富",
+      "url": "http://finance.eastmoney.com/a/202604243718091526.html"
+    },
+    {
+      "rank": 3,
+      "title": "八部门联合发布《金融产品网络营销管理办法》",
+      "summary": "央行等八部门联合印发新规：贷款产品不得使用「低门槛」「秒到账」「低利率」等营销话术；不得设置诱导金融消费者过度消费的算法模型；第三方平台不得将金融委托业务转委托。自2026年9月30日起实施。",
+      "category": "政策",
+      "relatedStocks": [],
+      "impact": "neutral",
+      "source": "东方财富",
+      "url": "http://finance.eastmoney.com/a/202604243718096941.html"
+    },
+    {
+      "rank": 4,
+      "title": "证监会部署2026年打击财务造假专项行动，强化AI监管",
+      "summary": "证监会部署新一轮打击和防范上市公司财务造假专项行动，突出「早发现、强防范、优机制」，重点强化财务舞弊监管AI大模型应用，加快建设第三方配合造假监测中心。此前两轮行动已查办263起案件线索，罚没33亿元，18家公司被强制退市。",
+      "category": "政策",
+      "relatedStocks": [],
+      "impact": "positive",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770815"
+    },
+    {
+      "rank": 5,
+      "title": "中兴通讯一季度净利润13.1亿元，同比下降46.58%",
+      "summary": "中兴通讯Q1业绩大幅下滑，净利润同比下降近五成，引发市场对通信设备板块景气度的担忧。",
+      "category": "财报",
+      "relatedStocks": [
+        "中兴通讯"
+      ],
+      "impact": "negative",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770818"
+    },
+    {
+      "rank": 6,
+      "title": "DeepSeek V4正式发布，华为昇腾加持，价格仍为「屠夫」级别",
+      "summary": "DeepSeek V4发布后首轮测评出炉：代码能力冲进开源前三，价格极具杀伤力——Flash版输出仅0.28美元/百万token，约为Claude Opus的1%。百万上下文成为标配，Agent底座之争打响。",
+      "category": "科技",
+      "relatedStocks": [
+        "华为概念",
+        "AI概念"
+      ],
+      "impact": "positive",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770798"
+    },
+    {
+      "rank": 7,
+      "title": "1190亿元超长期特别国债今起发行",
+      "summary": "财政部正式发行2026年超长期特别国债，含20年期340亿元和30年期850亿元，固定利率每半年付息，4月29日起上市交易。首批千亿超长期特别国债已完成发行，票面利率2.2%。",
+      "category": "政策",
+      "relatedStocks": [],
+      "impact": "positive",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770802"
+    },
+    {
+      "rank": 8,
+      "title": "中国巨石一季度净利润同比增长73.48%",
+      "summary": "中国巨石Q1营收52.82亿元（同比+17.93%），净利润12.67亿元（同比+73.48%），玻纤龙头业绩大增，行业景气度持续上行。",
+      "category": "财报",
+      "relatedStocks": [
+        "中国巨石"
+      ],
+      "impact": "positive",
+      "source": "东方财富",
+      "url": "http://finance.eastmoney.com/a/202604243718081481.html"
+    },
+    {
+      "rank": 9,
+      "title": "英特尔Q1财报超预期，盘后暴涨26%，多家机构上调目标价",
+      "summary": "英特尔Q1营收超市场预期，AI CPU需求引爆增长。盘后股价飙涨逾20%，多家机构上调其目标价。9个月股价从19美元涨至80美元，完成「AI弃子」到历史新高的史诗级逆转。",
+      "category": "海外",
+      "relatedStocks": [
+        "英特尔",
+        "芯片概念"
+      ],
+      "impact": "positive",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/world/2026-04-24/doc-inhvpusq4963695.shtml"
+    },
+    {
+      "rank": 10,
+      "title": "中东局势持续紧张：美伊和谈陷入僵局，霍尔木兹海峡航运堵塞",
+      "summary": "美伊和平谈判陷入僵局，伊朗副总统称将严厉回击对能源设施的袭击。特朗普宣布以黎停火协议延长三周。高盛称波斯湾石油日产量比战前水平低57%，供应恢复需数月。霍尔木兹海峡封锁致海湾供油骤降36%。",
+      "category": "地缘",
+      "relatedStocks": [
+        "石油",
+        "黄金"
+      ],
+      "impact": "negative",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3770808"
+    }
+  ],
+  "globalMarkets": [
+    {
+      "name": "道琼斯指数",
+      "value": "49,310.32",
+      "change": "-0.36%",
+      "direction": "down"
+    },
+    {
+      "name": "纳斯达克综合",
+      "value": "24,438.50",
+      "change": "-0.89%",
+      "direction": "down"
+    },
+    {
+      "name": "恒生指数",
+      "value": "25,978.07",
+      "change": "+0.24%",
+      "direction": "up"
+    },
+    {
+      "name": "日经225",
+      "value": "59,716.18",
+      "change": "+0.97%",
+      "direction": "up"
+    },
+    {
+      "name": "A50期指",
+      "value": "15,580.0",
+      "change": "-0.18%",
+      "direction": "down"
+    },
+    {
+      "name": "现货黄金",
+      "value": "4,681.45",
+      "change": "-0.27%",
+      "direction": "down"
+    },
+    {
+      "name": "WTI原油",
+      "value": "97.57",
+      "change": "+1.79%",
+      "direction": "up"
+    },
+    {
+      "name": "布伦特原油",
+      "value": "105+",
+      "change": "+1.5%",
+      "direction": "up"
+    },
+    {
+      "name": "美元指数",
+      "value": "98.79",
+      "change": "-0.03%",
+      "direction": "down"
+    },
+    {
+      "name": "离岸人民币",
+      "value": "6.8390",
+      "change": "+0.07%",
+      "direction": "up"
+    },
+    {
+      "name": "美元/日元",
+      "value": "159.74",
+      "change": "+0.02%",
+      "direction": "up"
+    },
+    {
+      "name": "纳指100期货",
+      "value": "---",
+      "change": "+0.6%",
+      "direction": "up"
+    },
+    {
+      "name": "现货白银",
+      "value": "---",
+      "change": "-1%+",
+      "direction": "down"
+    },
+    {
+      "name": "Meta",
+      "value": "---",
+      "change": "裁员10%",
+      "direction": "down"
+    }
+  ],
+  "researchReports": [
+    {
+      "institution": "摩根大通",
+      "title": "原油供给缺口被「伪需求下降」掩盖，更大冲击将至",
+      "summary": "摩根大通警告全球石油账目出了大问题。4月表观需求崩跌430万桶/日，规模超越2008年金融危机峰值，但真相并非需求萎缩——实为供应断供的统计镜像。库存去化已创2017年来最快速度，传统缓冲机制逐一失守。欧美消费者的价格痛苦尚未真正开始，市场出清代价将远比账面更为惨烈。",
+      "rating": "看多原油",
+      "targetStocks": [
+        "石油",
+        "能源"
+      ],
+      "sector": "大宗商品"
+    },
+    {
+      "institution": "高盛",
+      "title": "波斯湾石油日产量比战前水平低57%，供应恢复需数月",
+      "summary": "高盛两度发布报告指出波斯湾石油供应量较战前水平锐减57%，原油供应恢复将需要数月时间。维持对油价的看涨判断。",
+      "rating": "看多原油",
+      "targetStocks": [
+        "石油",
+        "中国海油"
+      ],
+      "sector": "大宗商品"
+    },
+    {
+      "institution": "高盛",
+      "title": "美股反弹后再次下跌风险很高",
+      "summary": "高盛本周报告指出虽维持标普500年底7600点目标价，但在经历强劲反弹之后再次下跌的风险很高。华尔街多机构担忧「顶部崩盘」模式：先暴涨后暴跌。",
+      "rating": "中性",
+      "targetStocks": [
+        "标普500"
+      ],
+      "sector": "宏观策略"
+    },
+    {
+      "institution": "摩根士丹利",
+      "title": "新兴市场股票远未进入新的长期牛市",
+      "summary": "摩根士丹利判断新兴市场股票目前远未进入新的长期牛市，对新兴市场持谨慎态度。",
+      "rating": "减持",
+      "targetStocks": [
+        "新兴市场ETF"
+      ],
+      "sector": "宏观策略"
+    },
+    {
+      "institution": "富达",
+      "title": "油价不跌，美股回调不止",
+      "summary": "富达警告在油价不回落的情况下美股回调不会停止。中东冲突对能源价格的传导效应将持续压制市场风险偏好。",
+      "rating": "中性",
+      "targetStocks": [],
+      "sector": "宏观策略"
+    },
+    {
+      "institution": "汇丰",
+      "title": "维持看好黄金前景",
+      "summary": "汇丰认为近期中东冲突加剧黄金短期波动但未改变中长期建设性看法。黄金短期走势取决于地缘局势演变。",
+      "rating": "买入",
+      "targetStocks": [
+        "黄金ETF",
+        "山东黄金"
+      ],
+      "sector": "大宗商品"
+    },
+    {
+      "institution": "国投证券",
+      "title": "AI抱团未结束，行情将扩散",
+      "summary": "中际旭创破万亿后，国投策略团队认为龙头破万亿标志产业进入高潮定价期。此后行情将扩散，二线品种与供需缺口环节将超额跑赢龙头。「科技+出海」双主线延续，AI涨价+出海新能源有望成为「新宁组合」。",
+      "rating": "买入",
+      "targetStocks": [
+        "中际旭创",
+        "新易盛",
+        "天孚通信"
+      ],
+      "sector": "科技"
+    },
+    {
+      "institution": "光大证券",
+      "title": "本周市场冲高回落，军工、科技领衔",
+      "summary": "光大证券判断本周市场特征为冲高回落，军工和科技板块表现领先。",
+      "rating": "增持",
+      "targetStocks": [],
+      "sector": "策略"
+    },
+    {
+      "institution": "SemiAnalysis",
+      "title": "供应链极度短缺，DRAM价格或翻2-3倍",
+      "summary": "SemiAnalysis CEO指出Anthropic新模型Mythos实现近两年最大能力跃迁，需求爆炸导致供应链全线告急：DRAM价格或翻2-3倍，台积电2028年资本支出或达千亿美元，CPU严重短缺。",
+      "rating": "买入",
+      "targetStocks": [
+        "三星电子",
+        "SK海力士",
+        "美光科技"
+      ],
+      "sector": "半导体"
+    }
+  ],
+  "marketSentiment": {
+    "summary": "隔夜美股三大指数涨跌不一，道指跌0.36%，纳指跌0.89%。中东局势持续紧张，霍尔木兹海峡航运受阻推高油价，WTI原油逼近98美元。A50期指夜盘微跌0.18%，离岸人民币基本持平。综合来看，地缘风险压制风险偏好，但AI产业链和一季报超预期个股仍为主线。",
+    "aShareOutlook": "中性",
+    "keyFactors": [
+      "中东局势推高油价",
+      "英特尔盘后暴涨提振科技情绪",
+      "中信证券Q1业绩超预期",
+      "DeepSeek V4发布催化AI板块",
+      "超长期特别国债发行释放流动性"
+    ]
+  }
+}
